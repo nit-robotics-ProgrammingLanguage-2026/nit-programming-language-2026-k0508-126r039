@@ -1,41 +1,43 @@
 #include <stdio.h>
 
-
 int main(void)
-#include <stdio.h>
 {
     int n;
-   if( scanf("%d", &n)!=1)
-   {
-    
-    return 1;
-   }
-   if (n<0){
-    printf("Error\n");
-   }else if (n==0){
-    printf("No\n");
-   }else{
-    int matched=0;
 
-    if (n%3==0){
-        printf("Up");
-        matched=1;
+    if (scanf("%d", &n) != 1) {
+        return 1;
     }
-    if (n%5==0){
-        printf("Go");
-        matched=1;
+
+    if (n < 0) {
+        printf("Error\n");
     }
-    if (n%7==0){
-        printf("!!");
-        matched=1;
+    else if (n == 0) {
+        printf("No\n");
     }
-    
-    if(!matched){
-        printf("No");
+    else {
+        int matched = 0;
+
+        if (n % 3 == 0) {
+            printf("Up");
+            matched = 1;
+        }
+
+        if (n % 5 == 0) {
+            printf("Go");
+            matched = 1;
+        }
+
+        if (n % 7 == 0) {
+            printf("!!");
+            matched = 1;
+        }
+
+        if (!matched) {
+            printf("No");
+        }
+
+        printf("\n");
     }
-    printf("\n");
-   }
-  
+
     return 0;
 }
-    

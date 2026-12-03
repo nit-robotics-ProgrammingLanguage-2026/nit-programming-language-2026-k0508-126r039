@@ -16,6 +16,7 @@ int main(void)
     if (n%3==0){
         printf("Up");
         matched=1;
+    }
     if (n%5==0){
         printf("Go");
         matched=1;
